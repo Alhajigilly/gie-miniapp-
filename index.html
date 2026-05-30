@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <title>GLOBAL INCOME</title>
+</head>
+<body>
+
+<h2>GLOBAL INCOME DASHBOARD</h2>
+
+<button onclick="getUser()">Load User</button>
+
+<p id="output"></p>
+
+<script>
+let tg = window.Telegram.WebApp;
+tg.ready();
+
+function getUser() {
+    let user = tg.initDataUnsafe.user;
+    document.getElementById("output").innerText =
+        "Hello " + user.first_name;
+}
+</script>
+
+</body>
+</html>
